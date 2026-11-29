@@ -1,2 +1,3 @@
-# tuition-fee-quote-generator
-A Python mini-project that calculates and generates a tuition fee quote   
+# Tuition Fee Quote Generator
+
+A Python mini-project built in Google Colab that calculates a customized tuition fee quote based on student details.
